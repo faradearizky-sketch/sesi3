@@ -1,0 +1,90 @@
+body {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0;
+    background-color: aliceblue;
+}
+
+nav {
+    display: flex;
+    position:fixed;
+    justify-content: space-evenly;
+    align-items: center;
+    border: solid;
+    border-radius: 50px;
+    border-color: antiquewhite;
+    background-color:#ffb6c1;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.hero img {
+    width: 200px;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+
+.biodata {
+    padding: 40px;
+    background-color:#FFEF9F;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.box {
+    background:#ae7575;;
+    border-radius: 8px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.portofolio {
+    padding: 40px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio-item {
+    border: 5px solid #ae7575;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.portfolio-item img {
+    width: 100%;
+}
+
+.portfolio-item h3 {
+    margin: 10px 0;
+}
+
+.portfolio-item p {
+    padding: 0 10px 10px;
+}
+
